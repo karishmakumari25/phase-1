@@ -1,0 +1,15 @@
+.box{
+
+    text-align: center;
+    rgb(19, 224, 224);
+}
+nav a {
+  float: right;         /* Right side align karega */
+  margin-left: 15px;    /* Links ke beech gap */
+  text-decoration: none;
+  color: black;
+}
+body {
+    background-color: #f0f8ff;  /* Light blue color example */
+}
+
